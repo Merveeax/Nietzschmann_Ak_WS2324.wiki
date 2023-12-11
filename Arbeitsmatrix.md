@@ -1,1 +1,1 @@
-![IMG_2444](https://github.com/Merveeax/Nietzschmann_Ak_WS2324/assets/115145491/435d0cd1-8a01-468e-87ea-e92cb5dc3812)
+![IMG_2445](https://github.com/Merveeax/Nietzschmann_Ak_WS2324/assets/115145491/95049257-1e78-4510-a28f-0a146d4d6561)
