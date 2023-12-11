@@ -1,6 +1,6 @@
 # Anwendungslogik
 
-IMG_2443.jpg
+
 
 Die Fahrgemeinschafts-Webanwendung **CampusCarpool** stellt eine effiziente Möglichkeit für Studierende dar, gemeinsam zum Campus zu pendeln. Durch die Integration von Daten aus zwei APIs wird die Organisation von Fahrgemeinschaften erleichtert.
 Der Prozess startet, indem ein **Studierender eine Fahrgemeinschaft anbietet.** Dabei werden **das Datum, der ****Startpunkt, der Endpunkt und das Automodell (Marke)** angegeben. Die Anwendung berechnet den **Fahrpreis** anhand **der Strecke und des gewählten Automodells.**
