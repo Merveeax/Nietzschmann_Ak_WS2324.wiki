@@ -24,3 +24,15 @@ Um diesen Herausforderungen zu begegnen, schlagen wir die Entwicklung eines Camp
 Durch die gemeinsame Nutzung von Fahrzeugen wird nicht nur die finanzielle Belastung für Studierende reduziert, sondern auch die Umweltauswirkungen minimiert. Die Bewertungsfunktion ermöglicht es den Nutzern, Qualitätsbewertungen abzugeben, um Vertrauen aufzubauen und die Dienstleistungsqualität zu verbessern. Mit der Zeit wird die Plattform dazu beitragen, dass weniger Fahrzeuge auf den Straßen unterwegs sind, was zu einer insgesamt geringeren Verkehrsdichte führt und sowohl den individuellen als auch den gemeinsamen Mobilitätsbedarf der Studierenden besser bedient.
 
 Die Implementierung dieses Campus Fahrgemeinschafts-Webdienstes könnte somit nicht nur die aktuellen Verkehrs- und Parkplatzprobleme lösen, sondern auch zu einer nachhaltigeren, effizienteren und sozialeren Mobilität auf dem Campus beitragen.
+
+**Stakeholder:**
+
+**Studierende:**
+
+Unsere Studierenden bilden eine vielfältige Gruppe, darunter Leon und seine Kommilitonen, die täglich mit der Herausforderung des Pendelverkehrs zum Campus konfrontiert sind. Ihre Bedürfnisse konzentrieren sich auf erschwingliche und effiziente Transportmöglichkeiten, die ihren Pendelverkehr erleichtern sollen. In erster Linie streben sie nach Kostenreduktion, Zeitersparnis und der Möglichkeit zur sozialen Interaktion während der Fahrt.
+
+**Fahrzeugbesitzer (Mitfahrgelegenheit-Anbieter):**
+
+Die Studierenden, die Fahrzeuge besitzen und Mitfahrgelegenheiten anbieten, haben spezifische Bedürfnisse und Interessen. Ihr Bedürfnis liegt darin, die Kosten für ihre Fahrten zu teilen und ein flexibles Fahrzeitmanagement zu ermöglichen. In ihren Interessen spiegeln sich Kostenersparnis, der Beitrag zur nachhaltigen Mobilität und das Potenzial für zusätzliche Einnahmen wider.
+
+Unsere Plattform ermöglicht es allen Studierenden, unabhängig davon, ob sie Fahrer oder Mitfahrer sind, ihre individuellen Bedürfnisse zu erfüllen und gemeinsame Interessen zu verfolgen.
