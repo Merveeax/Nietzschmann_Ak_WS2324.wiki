@@ -1,6 +1,5 @@
 # Dokumentation
 
-## Inhaltsverzeichnis
 
 ### 1. Einleitung
 
