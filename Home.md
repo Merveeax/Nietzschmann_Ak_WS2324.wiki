@@ -3,9 +3,9 @@
 
 ## **Mitglieder der Gruppe sind:**
 
-Michelle Nitzschmann,
+Michelle Nitzschmann
 
-Merve Ak,
+Merve Ak
 
 ### Betreuer: 
 
